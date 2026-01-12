@@ -1,0 +1,39 @@
+/* Dashboard.css */
+.dashboard-title {
+    @apply text-4xl font-bold mb-3 text-white tracking-tighter text-glow;
+}
+
+.dashboard-subtitle {
+    @apply text-slate-500 mb-12 text-sm font-mono tracking-widest uppercase;
+}
+
+.dashboard-section-title {
+    @apply text-xl font-bold text-white mb-8 tracking-tight flex items-center gap-3;
+}
+
+/* Summary Cards specific tweaks */
+.stats-grid {
+    @apply grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-16;
+}
+
+.stat-value {
+    @apply text-5xl font-bold tracking-tighter mb-2;
+}
+
+.stat-label {
+    @apply text-xs font-bold text-slate-500 uppercase tracking-widest;
+}
+
+/* Tables Section */
+.tables-grid {
+    @apply grid lg:grid-cols-2 gap-12 mb-16;
+}
+
+/* Quick Actions */
+.actions-row {
+    @apply flex items-center gap-10 py-10;
+}
+
+.action-link {
+    @apply transition-all duration-300;
+}

@@ -1,0 +1,49 @@
+/* Results.css */
+.results-header-wrapper {
+    @apply flex items-end justify-between mb-12 pb-8 border-b border-white/10;
+}
+
+.results-title {
+    @apply text-4xl font-bold text-white tracking-tighter text-glow;
+}
+
+.results-subtitle {
+    @apply text-slate-500 mt-3 text-xs font-mono uppercase tracking-[0.2em] max-w-xl;
+}
+
+.results-grid {
+    @apply grid md:grid-cols-12 gap-12;
+}
+
+.results-col-data {
+    @apply md:col-span-8 space-y-12;
+}
+
+.results-col-alerts {
+    @apply md:col-span-4 space-y-8;
+}
+
+.results-section-header {
+    @apply text-xl font-bold text-white mb-8 tracking-tight;
+}
+
+/* Alert specific enhancements */
+.alert-card-amber {
+    @apply bg-amber-500/5 border border-amber-500/20 border-l-4 border-l-amber-500 p-6 rounded-r-2xl;
+}
+
+.alert-card-blue {
+    @apply bg-blue-500/5 border border-blue-500/20 border-l-4 border-l-blue-500 p-6 rounded-r-2xl;
+}
+
+.alert-label {
+    @apply font-bold text-white text-sm mb-2 block tracking-tight;
+}
+
+.alert-text {
+    @apply text-sm text-slate-400 leading-relaxed;
+}
+
+.upload-another-btn {
+    @apply w-full py-5 rounded-2xl border-2 border-dashed border-white/10 text-slate-500 hover:border-emerald-500 hover:text-emerald-400 hover:bg-emerald-500/5 transition-all duration-300 font-bold text-sm uppercase tracking-widest;
+}

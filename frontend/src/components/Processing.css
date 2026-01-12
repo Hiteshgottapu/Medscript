@@ -1,0 +1,65 @@
+/* Processing.css */
+.processing-container {
+    @apply container py-20 flex flex-col items-center justify-center min-h-[60vh];
+}
+
+.processing-card {
+    @apply w-full max-w-lg bg-white/5 backdrop-blur-xl p-12 rounded-[2.5rem] border border-white/10 shadow-2xl shadow-black/50 text-center relative overflow-hidden;
+}
+
+.processing-card::before {
+    content: '';
+    @apply absolute -top-24 -left-24 w-48 h-48 bg-emerald-500/10 blur-[100px] rounded-full;
+}
+
+.processing-header {
+    @apply mb-12 relative z-10;
+}
+
+.processing-spinner-container {
+    @apply relative w-24 h-24 mx-auto mb-10;
+}
+
+.processing-spinner-bg {
+    @apply absolute inset-0 rounded-full border-[6px] border-white/5;
+}
+
+.processing-spinner-active {
+    @apply absolute inset-0 rounded-full border-[6px] border-emerald-500 border-t-transparent animate-spin shadow-lg;
+}
+
+.processing-title {
+    @apply text-3xl font-bold text-white mb-3 tracking-tight text-glow;
+}
+
+.processing-subtitle {
+    @apply text-slate-500 font-mono text-xs tracking-widest uppercase;
+}
+
+.processing-steps {
+    @apply space-y-5 text-left max-w-xs mx-auto relative z-10;
+}
+
+.processing-step-item {
+    @apply flex items-center gap-4 py-2;
+}
+
+.processing-step-icon {
+    @apply w-8 h-8 rounded-xl flex items-center justify-center text-xs font-bold transition-all duration-500 border;
+}
+
+.processing-step-label {
+    @apply text-sm transition-all duration-500 font-medium;
+}
+
+.step-active {
+    @apply bg-emerald-500 text-black border-emerald-400 shadow-md scale-110;
+}
+
+.step-complete {
+    @apply bg-emerald-500/10 text-emerald-400 border-emerald-500/20;
+}
+
+.step-pending {
+    @apply bg-white/5 text-slate-600 border-white/5;
+}

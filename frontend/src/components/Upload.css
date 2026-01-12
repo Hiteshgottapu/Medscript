@@ -1,0 +1,85 @@
+/* Upload.css */
+.upload-wrapper {
+    @apply container py-24;
+}
+
+.upload-inner {
+    @apply max-w-2xl mx-auto;
+}
+
+.upload-title {
+    @apply text-3xl font-bold mb-8 text-center text-white tracking-tight text-glow;
+}
+
+/* Input fields on upload page */
+.upload-inner .input-label {
+    @apply block text-sm font-semibold text-slate-700 mb-2 uppercase tracking-wide text-xs;
+}
+
+.upload-inner .input-field {
+    @apply block w-full rounded-xl bg-white border-2 border-slate-200 text-slate-900 placeholder-slate-400 focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20 sm:text-sm shadow-sm transition-all px-4 py-3 font-medium;
+}
+
+.upload-inner .input-field:focus {
+    @apply outline-none border-blue-500 bg-white;
+}
+
+.upload-dropzone {
+    @apply border-2 border-dashed rounded-[2rem] p-16 text-center transition-all duration-300 cursor-pointer backdrop-blur-md;
+}
+
+.upload-dropzone-active {
+    @apply border-emerald-500 bg-emerald-500/10 shadow-xl;
+}
+
+.upload-dropzone-inactive {
+    @apply border-white/10 bg-white/5 hover:border-emerald-500/40 hover:bg-white/10;
+}
+
+.upload-dropzone-filled {
+    @apply bg-emerald-500/5 border-emerald-500/30;
+}
+
+.upload-drop-content {
+    @apply text-center;
+}
+
+.upload-file-icon {
+    @apply text-5xl mb-6;
+}
+
+.upload-filename {
+    @apply font-bold text-xl text-white mb-2;
+}
+
+.upload-remove-btn {
+    @apply text-xs font-bold uppercase tracking-widest text-rose-400 hover:text-rose-300 transition-colors mt-6 py-2 px-4 rounded-full bg-rose-500/10 border border-rose-500/20;
+}
+
+.upload-placeholder-icon {
+    @apply text-6xl text-slate-700 mb-6 group-hover:text-emerald-500/50 transition-colors;
+}
+
+.upload-placeholder-text {
+    @apply text-xl font-bold text-white mb-3;
+}
+
+.upload-placeholder-subtext {
+    @apply text-slate-500 text-sm font-mono mb-8;
+}
+
+.upload-label {
+    @apply inline-flex items-center cursor-pointer;
+}
+
+.upload-input-hidden {
+    @apply hidden;
+}
+
+.upload-actions {
+    @apply mt-10 text-center;
+}
+
+.upload-submit-btn {
+    @apply w-full;
+}

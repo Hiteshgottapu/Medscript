@@ -1,0 +1,26 @@
+/* History.css */
+.history-title {
+    @apply text-4xl font-bold mb-3 text-white tracking-tighter text-glow;
+}
+
+.history-subtitle {
+    @apply text-slate-500 mb-12 text-sm font-mono tracking-widest uppercase;
+}
+
+/* Empty State */
+.history-empty-state {
+    @apply text-center py-40 bg-white/5 rounded-[2.5rem] border border-white/5 backdrop-blur-md;
+}
+
+.history-empty-text {
+    @apply text-2xl font-bold text-white mb-3 tracking-tight;
+}
+
+.history-empty-subtext {
+    @apply text-slate-500 mb-10 font-mono text-sm;
+}
+
+/* Actions */
+.history-view-link {
+    @apply text-emerald-500 font-medium hover:text-emerald-400 transition-colors cursor-pointer text-sm;
+}

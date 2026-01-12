@@ -1,0 +1,128 @@
+/* Landing.css - Light Theme */
+.landing-wrapper {
+    @apply text-slate-700 min-h-screen;
+}
+
+/* Sections */
+.landing-section {
+    @apply py-16 border-b border-blue-100 last:border-0;
+}
+
+.landing-hero {
+    @apply py-20;
+}
+
+/* Typography */
+.section-title {
+    @apply text-3xl font-bold mb-8 text-slate-900 tracking-tight text-center;
+}
+
+/* Hero Elements */
+.hero-headline {
+    @apply text-4xl md:text-5xl lg:text-6xl font-bold mb-6 text-slate-900 leading-[1.05] tracking-tighter;
+}
+
+.hero-subtext {
+    @apply text-lg text-slate-600 mb-8 leading-relaxed max-w-2xl font-normal;
+}
+
+.hero-cta-group {
+    @apply flex gap-6 items-center;
+}
+
+/* How It Works */
+.steps-grid {
+    @apply grid md:grid-cols-3 gap-8 mt-8;
+}
+
+.step-card {
+    @apply p-8 rounded-3xl bg-white border-2 border-blue-100 hover:border-blue-300 transition-all duration-500 hover:shadow-xl;
+}
+
+.step-icon-wrapper {
+    @apply w-14 h-14 rounded-2xl bg-gradient-to-br from-blue-100 to-purple-100 text-blue-600 flex items-center justify-center mb-8 border-2 border-blue-200 group-hover:scale-110 group-hover:shadow-lg transition-all;
+}
+
+.step-title {
+    @apply text-xl font-bold mb-4 text-slate-900 tracking-tight;
+}
+
+.step-desc {
+    @apply text-slate-600 leading-relaxed font-medium;
+}
+
+/* Benefits */
+.benefits-grid {
+    @apply grid md:grid-cols-3 gap-8;
+}
+
+.benefit-card {
+    @apply p-10 rounded-3xl bg-gradient-to-br from-blue-50 to-purple-50 border-2 border-blue-100 hover:border-blue-200 hover:shadow-xl transition-all duration-300;
+}
+
+.benefit-title {
+    @apply text-xl font-bold mb-4 text-blue-700 tracking-tight;
+}
+
+.benefit-desc {
+    @apply text-slate-600 leading-relaxed;
+}
+
+/* Security - Minimal Trust Section */
+.security-section {
+    @apply bg-white;
+}
+
+.security-content {
+    @apply max-w-2xl mx-auto text-center py-8;
+}
+
+.security-headline {
+    @apply text-2xl font-semibold text-slate-900 mb-6 tracking-tight;
+}
+
+.security-description {
+    @apply text-base text-slate-600 leading-relaxed mb-8;
+}
+
+/* Security */
+.security-section {
+    @apply bg-slate-50 border-y-2 border-slate-200;
+}
+
+.security-content {
+    @apply max-w-4xl mx-auto text-center py-4;
+}
+
+.security-points {
+    @apply flex flex-col gap-4 max-w-2xl mx-auto;
+}
+
+.security-point {
+    @apply flex items-center justify-center gap-3 text-slate-700 text-sm;
+}
+
+.security-icon {
+    @apply text-blue-600 flex-shrink-0;
+}
+
+/* Footer */
+.footer {
+    @apply py-12 border-t-2 border-blue-100 mt-12;
+}
+
+.footer-content {
+    @apply container flex flex-col md:flex-row justify-between items-center gap-8;
+}
+
+.footer-logo {
+    @apply text-2xl font-bold text-slate-900 tracking-tighter font-mono uppercase;
+}
+
+.footer-links {
+    @apply flex gap-10 text-sm font-medium text-slate-600;
+}
+
+.footer-link {
+    @apply hover:text-blue-600 transition-colors cursor-pointer;
+}
